@@ -26,7 +26,7 @@ i.	“Predicted Life Expectancy by WHO Region (Mixed Effects Model 2.png”, \
 j.	“Regional Improvement in Life Expectancy (2000-2021).png”, \
 k.	“Healthcare Spending Efficiency (2000-2021).png”, \
 l.	“Impact of Healthcare Spending by Region.png”, and \
-m.	“Mortality Profiles Across 20 Countries” \
+m.	“Mortality Profiles Across 20 Countries” 
 5.	Open ZIP file to download figures
 
 ### Dataset Availability
