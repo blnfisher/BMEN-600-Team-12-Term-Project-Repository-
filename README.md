@@ -14,19 +14,19 @@ How is health expenditure per capita associated with life expectancy at birth ac
 2.	Open "life_expectancy_health_expenditure_colab_updated.ipynb" file
 3.	Run all cells, and when prompted, upload the CSV file
 4.	Receive the following visualizations (optional cell to download a ZIP containing .png files):
-a.	"health_expenditure_vs_life_expectancy.png",
+a.	"health_expenditure_vs_life_expectancy.png", \
 b.	"life_expectancy_per_expenditure_by_year.png", \
-c.	“Regional Average Health Expenditure vs Life Expectancy (2000-2021).png”,
-d.	“Healthcare Efficiency by WHO Region (2000-2021).png”, 
-e.	“Observed vs Predicted Life Expectancy.png”, 
-f.	“Regional Effects Relative to Africa.png”, 
-g.	“Countries Performing Better or Worse Than Expected Based on Spending and Region.png”, 
-h.	“Healthcare Spending and Life Expectancy by Region (Log Scale).png”, 
-i.	“Predicted Life Expectancy by WHO Region (Mixed Effects Model 2.png”, 
-j.	“Regional Improvement in Life Expectancy (2000-2021).png”, 
-k.	“Healthcare Spending Efficiency (2000-2021).png”, 
-l.	“Impact of Healthcare Spending by Region.png”, and 
-m.	“Mortality Profiles Across 20 Countries” 
+c.	“Regional Average Health Expenditure vs Life Expectancy (2000-2021).png”, \
+d.	“Healthcare Efficiency by WHO Region (2000-2021).png”, \
+e.	“Observed vs Predicted Life Expectancy.png”, \
+f.	“Regional Effects Relative to Africa.png”, \
+g.	“Countries Performing Better or Worse Than Expected Based on Spending and Region.png”, \
+h.	“Healthcare Spending and Life Expectancy by Region (Log Scale).png”, \
+i.	“Predicted Life Expectancy by WHO Region (Mixed Effects Model 2.png”, \
+j.	“Regional Improvement in Life Expectancy (2000-2021).png”, \
+k.	“Healthcare Spending Efficiency (2000-2021).png”, \
+l.	“Impact of Healthcare Spending by Region.png”, and \
+m.	“Mortality Profiles Across 20 Countries” \
 5.	Open ZIP file to download figures
 
 ### Dataset Availability
