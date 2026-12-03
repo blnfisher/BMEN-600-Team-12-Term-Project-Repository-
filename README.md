@@ -12,7 +12,7 @@ How is health expenditure per capita associated with life expectancy at birth ac
 ### Dataset Access Instructions
 1.	Download "country_year_data.csv" and “WHS2026_DATADOWNLOAD.csv” files
 2.	Open "life_expectancy_health_expenditure_colab_updated.ipynb" file
-3.	Run all cells, and when prompted, upload the CSV file
+3.	Run all cells, and when prompted, upload the CSV files
 4.	Receive the following visualizations (optional cell to download a ZIP containing .png files): \
 a.	"health_expenditure_vs_life_expectancy.png", \
 b.	"life_expectancy_per_expenditure_by_year.png", \
