@@ -35,7 +35,7 @@ The WHO life-expectancy data, Global Health Expenditure Database, and World Heal
 ### AI-Assisted Work
 We used OpenAI to combine and organize our dataset to create the "country_year_data.csv" file. We also used OpenAI to develop the Google Colab code to create visualizations from the data we collected from the WHO dataset. Google Colab was used to generate and run our code to create our figures. Gemini was used to edit down data interpretations and produce a cohesive analysis.
 
-### Author Contributions for Midterm Research Plan
+### Author Contributions
 Tala contributed to the abstract, introduction, results, discussion, and conclusion. Brendan developed the code and contributed to the methods and evaluation. Jessica contributed to the dataset description, development of the code, responsible use, methods, and evaluation. Irene contributed to the abstract, introduction, background research, responsible use, discussion and conclusion.
 
 # November 6
